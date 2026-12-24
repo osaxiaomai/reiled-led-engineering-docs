@@ -1,19 +1,28 @@
-# REILED LED Display Engineering & Technical Documentation
+# REILED Commercial LED Display Engineering Docs & Reference Hub
 
-Official open technical reference repository by **[REILED](https://reiled.com)** — covering commercial LED display engineering formulas, controller architecture, field troubleshooting, and hardware specifications for AV integrators, rental houses, and maintenance engineers.
+Open technical specifications, NovaStar / Huidu / Colorlight control system guides, power & load formulas, transparent LED film comparisons, and commercial LED display troubleshooting references maintained by **REILED (Shenzhen LED Display Factory)**.
 
-## Documentation Index
+- Official Website: https://reiled.com/
+- Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
+- Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
+- Last Updated: `2026-12-24` (15 engineering guides)
 
-| Topic | Target Application | Full Interactive Guide |
-| :--- | :--- | :--- |
-| [Synchronous vs. Asynchronous LED Control Systems](guides/led-control-systems-synchronous-vs-asynchronous.md) | NovaStar MX30/VX1000 vs. TB10/TB40/TB60, Huidu | [Read on reiled.com](https://reiled.com/led-control-systems-synchronous-vs-asynchronous-guide/) |
-| [LED Display Power Consumption & Breaker Calculator](guides/led-display-power-consumption-calculator.md) | 110V/220V/380V Amps, MeanWell & G-Energy 5V PSUs | [Read on reiled.com](https://reiled.com/led-display-power-consumption-complete-calculation-guide/) |
-| [HUB75 Horizontal Line Fault Troubleshooting](guides/hub75-horizontal-line-troubleshooting.md) | Field repair, MRV208/MRV336, R712, 5V stability | [Read on reiled.com](https://reiled.com/how-to-fix-horizontal-line-issues-in-led-displays/) |
-| [5th Gen Foldable GOB LED Poster Specs (42.5kg)](guides/foldable-gob-led-poster-5th-gen-specs.md) | 650×2065mm portable signage, PowerCON cascading | [Product & CAD](https://reiled.com/product/professional-foldable-gob-led-poster-screen/) |
-| [DVLED & Custom 360° Irregular LED Screens](guides/dvled-and-custom-irregular-led-guide.md) | Boardrooms, 360° spheres (30cm–150cm+), creative walls | [Read on reiled.com](https://reiled.com/what-is-dvled-direct-view-led-display-guide/) |
-| [Commercial LED Poster Display Engineering Guide (2026)](guides/led-poster-display-engineering-guide.md) | Foldable GOB, Rolling & Transparent Holographic Posters | [Read on reiled.com](https://reiled.com/led-poster-display-guide/) |
+## Engineering Guides Index
 
-## Resources & Support
-- **Factory Video Hub (72H Aging & Demos):** https://reiled.com/video-hub/
-- **In-Stock Spare Parts (NovaStar / Colorlight / MeanWell):** https://reiled.com/led-display-replacement-parts/
-- **Technical Support & DDP Quotes:** WhatsApp `+86 139 2283 9425` (Alice) | `info@reiled.com`
+| Engineering Guide | Official REILED Reference |
+| :--- | :--- |
+| [COB vs GOB vs SMD LED Display (2026–2027): Real Cost, Durability &amp; Fine-Pitch Selection Guide](guides/cob-vs-gob-vs-smd-led-display-2026-2027-cost-durability-fine-pitch-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [Colorlight 5A-75E Receiving Card Wiring Guide: 16 HUB75 Ports, 256×1024 &amp; 120/240Hz Setup](guides/colorlight-5a-75e-receiving-card-wiring-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [DVLED & Custom 360° Irregular LED Display Engineering Guide](guides/dvled-and-custom-irregular-led-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [5th Generation Foldable GOB LED Poster Screen Specifications](guides/foldable-gob-led-poster-5th-gen-specs.md) | [Official Web Guide](https://reiled.com/) |
+| [HUB75 Horizontal Line Faults: 4-Step Field Troubleshooting](guides/hub75-horizontal-line-troubleshooting.md) | [Official Web Guide](https://reiled.com/) |
+| [Huidu HD-R712 Receiving Card Guide: 12 HUB75E Ports, PWM IC Loading &amp; Power Wiring](guides/huidu-hd-r712-receiving-card-guide-hub75e-pwm-power-wiring.md) | [Official Web Guide](https://reiled.com/) |
+| [ISE 2027 Transparent LED Guide: Holographic Film vs P3.91-7.81 Window Display (Brightness &amp; Cost)](guides/ise-2027-transparent-led-guide-holographic-film-vs-p391-p781-window-display.md) | [Official Web Guide](https://reiled.com/) |
+| [LED Control Systems: Synchronous vs. Asynchronous Architecture](guides/led-control-systems-synchronous-vs-asynchronous.md) | [Official Web Guide](https://reiled.com/) |
+| [LED Display Power Consumption & Electrical Sizing Formulas](guides/led-display-power-consumption-calculator.md) | [Official Web Guide](https://reiled.com/) |
+| [Commercial LED Poster Display Engineering Guide (2026): Foldable GOB, Rolling & Transparent Architectures](guides/led-poster-display-engineering-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [LED Display Power Supply (4.5V vs 5V) &amp; Mixed Receiving Card Replacement Guide (NovaStar, Huidu &amp; Colorlight)](guides/led-power-supply-4-5v-vs-5v-mixed-receiving-card-replacement-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [LED Video Processor Cascading &amp; 4K Multi-Screen Splicing Guide (NovaStar VX vs Huidu VP Series)](guides/led-video-processor-cascading-4k-multi-screen-splicing-novastar-vx-vs-huidu-vp.md) | [Official Web Guide](https://reiled.com/) |
+| [Complete NovaStar & LED Control Password Cheat Sheet (2026 Edition)](guides/novastar-led-control-software-password-cheat-sheet.md) | [Official Web Guide](https://reiled.com/) |
+| [NovaLCT Troubleshooting Guide for LED Display Setup](guides/novastar-novalct-troubleshooting-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [NovaStar VC2, VC4, VC6, VC10, VC16 &amp; VC24 Selection Guide: Pixel Capacity, Inputs &amp; Model Comparison](guides/novastar-vc-series-vc2-vc4-vc6-vc10-vc16-vc24-selection-guide.md) | [Official Web Guide](https://reiled.com/) |
