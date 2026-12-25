@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2026-12-24` (15 engineering guides)
+- Last Updated: `2026-12-25` (16 engineering guides)
 
 ## Engineering Guides Index
 
@@ -13,6 +13,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | :--- | :--- |
 | [COB vs GOB vs SMD LED Display (2026–2027): Real Cost, Durability &amp; Fine-Pitch Selection Guide](guides/cob-vs-gob-vs-smd-led-display-2026-2027-cost-durability-fine-pitch-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [Colorlight 5A-75E Receiving Card Wiring Guide: 16 HUB75 Ports, 256×1024 &amp; 120/240Hz Setup](guides/colorlight-5a-75e-receiving-card-wiring-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [Curved & Cylindrical Soft Flexible LED Display Cost & Cabinet Radius Design Guide (P1.56 vs P2.5)](guides/curved-cylindrical-soft-flexible-led-display-cost-cabinet-radius-guide-p1-56-vs-.md) | [Official Web Guide](https://reiled.com/) |
 | [DVLED & Custom 360° Irregular LED Display Engineering Guide](guides/dvled-and-custom-irregular-led-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [5th Generation Foldable GOB LED Poster Screen Specifications](guides/foldable-gob-led-poster-5th-gen-specs.md) | [Official Web Guide](https://reiled.com/) |
 | [HUB75 Horizontal Line Faults: 4-Step Field Troubleshooting](guides/hub75-horizontal-line-troubleshooting.md) | [Official Web Guide](https://reiled.com/) |
