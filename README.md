@@ -5,12 +5,13 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2026-12-27` (19 engineering guides)
+- Last Updated: `2026-12-27` (20 engineering guides)
 
 ## Engineering Guides Index
 
 | Engineering Guide | Official REILED Reference |
 | :--- | :--- |
+| [135-Inch All-in-One LED Display Power & Cooling Requirements: 4.5V vs 5V PSU Selection](guides/135-inch-all-in-one-led-display-power-cooling-4-5v-vs-5v-psu-selection.md) | [Official Web Guide](https://reiled.com/) |
 | [COB vs GOB vs SMD LED Display (2026–2027): Real Cost, Durability &amp; Fine-Pitch Selection Guide](guides/cob-vs-gob-vs-smd-led-display-2026-2027-cost-durability-fine-pitch-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [Colorlight 5A-75E Receiving Card Wiring Guide: 16 HUB75 Ports, 256×1024 &amp; 120/240Hz Setup](guides/colorlight-5a-75e-receiving-card-wiring-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [Curved & Cylindrical Soft Flexible LED Display Cost & Cabinet Radius Design Guide (P1.56 vs P2.5)](guides/curved-cylindrical-soft-flexible-led-display-cost-cabinet-radius-guide-p1-56-vs-.md) | [Official Web Guide](https://reiled.com/) |
