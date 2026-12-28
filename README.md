@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2026-12-28` (20 engineering guides)
+- Last Updated: `2026-12-28` (21 engineering guides)
 
 ## Engineering Guides Index
 
@@ -28,6 +28,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | [LED Video Processor Cascading &amp; 4K Multi-Screen Splicing Guide (NovaStar VX vs Huidu VP Series)](guides/led-video-processor-cascading-4k-multi-screen-splicing-novastar-vx-vs-huidu-vp.md) | [Official Web Guide](https://reiled.com/) |
 | [Complete NovaStar & LED Control Password Cheat Sheet (2026 Edition)](guides/novastar-led-control-software-password-cheat-sheet.md) | [Official Web Guide](https://reiled.com/) |
 | [NovaLCT Troubleshooting Guide for LED Display Setup](guides/novastar-novalct-troubleshooting-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [NovaStar Taurus T50/TB50 Media Player Setup Guide: Playback, Sync & LCB Configuration](guides/novastar-taurus-t50-tb50-media-player-setup-guide-playback-sync-lcb-configuratio.md) | [Official Web Guide](https://reiled.com/) |
 | [NovaStar VC2, VC4, VC6, VC10, VC16 &amp; VC24 Selection Guide: Pixel Capacity, Inputs &amp; Model Comparison](guides/novastar-vc-series-vc2-vc4-vc6-vc10-vc16-vc24-selection-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [Outdoor Rental LED Screen 2026: Wind Load, Salt-Mist Protection & High-Refresh Filming Specs](guides/outdoor-rental-led-screen-2026-wind-load-salt-mist-high-refresh-filming.md) | [Official Web Guide](https://reiled.com/) |
 | [How to Repair Lifted LED Module PCB Pads (SMD 1010/1515/1921/2121): 0.08mm ENIG Circuit Paper Guide](guides/repair-lifted-led-module-pcb-pads-smd-1010-1515-1921-2121-enig-circuit-paper-gui.md) | [Official Web Guide](https://reiled.com/) |
