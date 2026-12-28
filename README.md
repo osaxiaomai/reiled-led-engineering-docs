@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2026-12-27` (20 engineering guides)
+- Last Updated: `2026-12-28` (20 engineering guides)
 
 ## Engineering Guides Index
 

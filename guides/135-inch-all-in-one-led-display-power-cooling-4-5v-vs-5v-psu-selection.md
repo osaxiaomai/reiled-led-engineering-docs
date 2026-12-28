@@ -1,7 +1,7 @@
 # 135-Inch All-in-One LED Display Power & Cooling Requirements: 4.5V vs 5V PSU Selection
 
 > **Canonical Guide:** https://reiled.com/135-inch-all-in-one-led-display-power-cooling-4-5v-vs-5v-psu-selection/  
-> **Updated:** 2026-12-27 | **Publisher:** REILED Shenzhen LED Display Factory (`info@reiled.com` | WhatsApp `+86 139 2283 9425`, Alice)
+> **Updated:** 2026-12-28 | **Publisher:** REILED Shenzhen LED Display Factory (`info@reiled.com` | WhatsApp `+86 139 2283 9425`, Alice)
 
 **Summary:** 135-inch all-in-one LED display power and cooling guide: 4.5V vs 5V PSU selection, heat load, airflow clearance, and TCO risk control for B2B buyers.
 
