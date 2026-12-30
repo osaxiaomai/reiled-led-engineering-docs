@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2026-12-30` (22 engineering guides)
+- Last Updated: `2026-12-31` (23 engineering guides)
 
 ## Engineering Guides Index
 
@@ -20,6 +20,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | [5th Generation Foldable GOB LED Poster Screen Specifications](guides/foldable-gob-led-poster-5th-gen-specs.md) | [Official Web Guide](https://reiled.com/) |
 | [HUB75 Horizontal Line Faults: 4-Step Field Troubleshooting](guides/hub75-horizontal-line-troubleshooting.md) | [Official Web Guide](https://reiled.com/) |
 | [Huidu HD-R712 Receiving Card Guide: 12 HUB75E Ports, PWM IC Loading &amp; Power Wiring](guides/huidu-hd-r712-receiving-card-guide-hub75e-pwm-power-wiring.md) | [Official Web Guide](https://reiled.com/) |
+| [Huidu HD-VP620 Video Processor Guide: 3.9M Pixels, 4K@60Hz & PIP/POP Setup for Rental Screens](guides/huidu-hd-vp620-video-processor-guide-rental-screens.md) | [Official Web Guide](https://reiled.com/) |
 | [ISE 2027 Transparent LED Guide: Holographic Film vs P3.91-7.81 Window Display (Brightness &amp; Cost)](guides/ise-2027-transparent-led-guide-holographic-film-vs-p391-p781-window-display.md) | [Official Web Guide](https://reiled.com/) |
 | [LED Control Systems: Synchronous vs. Asynchronous Architecture](guides/led-control-systems-synchronous-vs-asynchronous.md) | [Official Web Guide](https://reiled.com/) |
 | [LED Display Power Consumption & Electrical Sizing Formulas](guides/led-display-power-consumption-calculator.md) | [Official Web Guide](https://reiled.com/) |
