@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2027-01-01` (25 engineering guides)
+- Last Updated: `2027-01-01` (26 engineering guides)
 
 ## Engineering Guides Index
 
@@ -29,6 +29,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | [Commercial LED Poster Display Engineering Guide (2026): Foldable GOB, Rolling & Transparent Architectures](guides/led-poster-display-engineering-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [LED Display Power Supply (4.5V vs 5V) &amp; Mixed Receiving Card Replacement Guide (NovaStar, Huidu &amp; Colorlight)](guides/led-power-supply-4-5v-vs-5v-mixed-receiving-card-replacement-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [LED Video Processor Cascading &amp; 4K Multi-Screen Splicing Guide (NovaStar VX vs Huidu VP Series)](guides/led-video-processor-cascading-4k-multi-screen-splicing-novastar-vx-vs-huidu-vp.md) | [Official Web Guide](https://reiled.com/) |
+| [Linsn TS901 Sending Card & TS962/EB901/RV998 Receiving Card Guide (2027): Rental Screen Signal Chain Setup](guides/linsn-ts901-sending-card-ts962-eb901-rv998-receiving-card-rental-signal-chain-gu.md) | [Official Web Guide](https://reiled.com/) |
 | [Complete NovaStar & LED Control Password Cheat Sheet (2026 Edition)](guides/novastar-led-control-software-password-cheat-sheet.md) | [Official Web Guide](https://reiled.com/) |
 | [NovaLCT Troubleshooting Guide for LED Display Setup](guides/novastar-novalct-troubleshooting-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [NovaStar Taurus T50/TB50 Media Player Setup Guide: Playback, Sync & LCB Configuration](guides/novastar-taurus-t50-tb50-media-player-setup-guide-playback-sync-lcb-configuratio.md) | [Official Web Guide](https://reiled.com/) |
