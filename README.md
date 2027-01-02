@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2027-01-01` (26 engineering guides)
+- Last Updated: `2027-01-02` (27 engineering guides)
 
 ## Engineering Guides Index
 
@@ -15,6 +15,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | [135-Inch All-in-One LED Display TCO 2027 (ISE 2027 Edition): Purchase Price, Power, Cooling & 5-Year Conference Room Cost](guides/135-inch-all-in-one-led-display-tco-2027-ise-edition.md) | [Official Web Guide](https://reiled.com/) |
 | [COB vs GOB vs SMD LED Display (2026–2027): Real Cost, Durability &amp; Fine-Pitch Selection Guide](guides/cob-vs-gob-vs-smd-led-display-2026-2027-cost-durability-fine-pitch-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [Colorlight 5A-75E Receiving Card Wiring Guide: 16 HUB75 Ports, 256×1024 &amp; 120/240Hz Setup](guides/colorlight-5a-75e-receiving-card-wiring-guide.md) | [Official Web Guide](https://reiled.com/) |
+| [Creative Sphere & Irregular LED Display 2027: 360° Content Mapping, Rigging & ISE/CES Retail Event ROI](guides/creative-sphere-irregular-led-display-2027-360-content-mapping-rigging-event-roi.md) | [Official Web Guide](https://reiled.com/) |
 | [Curved & Cylindrical Soft Flexible LED Display Cost & Cabinet Radius Design Guide (P1.56 vs P2.5)](guides/curved-cylindrical-soft-flexible-led-display-cost-cabinet-radius-guide-p1-56-vs-.md) | [Official Web Guide](https://reiled.com/) |
 | [DVLED & Custom 360° Irregular LED Display Engineering Guide](guides/dvled-and-custom-irregular-led-guide.md) | [Official Web Guide](https://reiled.com/) |
 | [EuroCIS 2027 Retail LED Display Guide: Foldable GOB Posters vs Transparent Window Film (EU DDP Pricing)](guides/eurocis-2027-retail-led-display-guide-foldable-gob-poster-vs-transparent-window-.md) | [Official Web Guide](https://reiled.com/) |
