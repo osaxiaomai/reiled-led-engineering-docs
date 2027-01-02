@@ -5,7 +5,7 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 - Official Website: https://reiled.com/
 - Live Factory Video Hub (72h Aging & Hardware Demos): https://reiled.com/video-hub/
 - Technical Support & Direct Factory Inquiries: `info@reiled.com` | WhatsApp: `+86 139 2283 9425` (Alice)
-- Last Updated: `2027-01-02` (27 engineering guides)
+- Last Updated: `2027-01-02` (28 engineering guides)
 
 ## Engineering Guides Index
 
@@ -38,3 +38,4 @@ Open technical specifications, NovaStar / Huidu / Colorlight control system guid
 | [Outdoor Rental LED Screen 2026: Wind Load, Salt-Mist Protection & High-Refresh Filming Specs](guides/outdoor-rental-led-screen-2026-wind-load-salt-mist-high-refresh-filming.md) | [Official Web Guide](https://reiled.com/) |
 | [P3.91 Rental LED Screen Price 2026: 500×500mm Cabinet Cost, Flight Case & Event ROI Breakdown](guides/p3-91-rental-led-screen-price-2026-500x500mm-cabinet-flight-case-roi.md) | [Official Web Guide](https://reiled.com/) |
 | [How to Repair Lifted LED Module PCB Pads (SMD 1010/1515/1921/2121): 0.08mm ENIG Circuit Paper Guide](guides/repair-lifted-led-module-pcb-pads-smd-1010-1515-1921-2121-enig-circuit-paper-gui.md) | [Official Web Guide](https://reiled.com/) |
+| [Sysolution D90 Receiving Card & D70-16/M60/M90 Guide: Rental Screen HUB75 Wiring & Power Setup](guides/sysolution-d90-receiving-card-d70-16-m60-m90-hub75-wiring-power-guide.md) | [Official Web Guide](https://reiled.com/) |
